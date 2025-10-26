@@ -1,0 +1,98 @@
+*{
+    padding: 0; 
+    margin: 0; 
+    box-sizing: border-box; 
+    scroll-behavior: smooth;
+}  
+body{
+    background-color: rgb(23, 22, 22); 
+
+}
+header h2{ 
+    color: white; 
+    text-align: center; 
+    position: relative; 
+    top: 4rem; 
+    font-size: 40px; 
+    color: rgb(59, 185, 59); 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+
+} 
+header .boxes{ 
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); 
+    position: relative; 
+    top: 10rem; 
+    row-gap: 20px; 
+    flex-wrap: wrap; 
+    align-content: center; 
+    position: relative; 
+  
+
+} 
+img{
+    width: 15rem; 
+    position: relative; 
+    left: 3rem; 
+    top: 3rem;
+    
+
+}  
+header .box{
+    width: 20rem; 
+    height: 22rem; 
+    border: 1px solid none; 
+    border-radius: 7px; 
+    background-color: rgb(40, 39, 39); 
+
+}
+header .box h4{ 
+    position: relative; 
+    top: 5rem; 
+    left: 5rem; 
+    color: white; 
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+} 
+header .box i{
+    position: relative; 
+    top: 6rem;
+}
+header .box .h1{
+    position: relative; 
+    top: 6rem;
+} 
+header .box .h2{
+    position: relative; 
+    top: 6rem;
+} 
+header .box:hover{
+    transform: scale(1.09); 
+    transition: 0.4s;
+} 
+@media (max-width:500px){
+    body{
+    display: flex; 
+    flex-wrap: wrap; 
+
+        justify-content: center; 
+    }
+} 
+
+.boxes .box h4,p {
+
+
+
+
+
+        visibility: visible;  
+
+    
+}
+.boxes .box h4,p {  
+
+    visibility: hidden; 
+    background: linear-gradient(rgba(0, 0, 0, 0.6), #4fc425);
+
+
+}
